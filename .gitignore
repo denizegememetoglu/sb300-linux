@@ -1,0 +1,3 @@
+*.log
+sb300_hci_events.txt
+__pycache__/
