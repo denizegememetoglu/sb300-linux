@@ -1,0 +1,11 @@
+[Unit]
+Description=Philips SB300: pairing agent + A2DP lock
+
+[Service]
+Environment=SB300_ADDRESS=AA:BB:CC:DD:EE:FF
+ExecStart=/usr/bin/python3 %h/sb300-linux/sb300d.py
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target
